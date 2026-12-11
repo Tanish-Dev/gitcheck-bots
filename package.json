@@ -1,0 +1,13 @@
+{
+  "name": "gitcheck-bots",
+  "version": "0.1.0",
+  "description": "A Grok Bot team that screens hackathon repos and drafts a ranked shortlist.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "gitcheck-bots": "src/screen.mjs" },
+  "scripts": {
+    "screen": "node src/screen.mjs demo/repos.sample.csv --out out",
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "UNLICENSED"
+}
